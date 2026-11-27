@@ -17,7 +17,6 @@ pub const POPULATION_SIZE: usize = 64;
 pub const CONVERGENCE_THRESHOLD: u8 = 10;
 pub const MAX_ITERATIONS: u8 = 100;
 pub const MUTATION_PROBABILITY: f32 = 0.25;
-
 pub const STACK_PENALTY_FACTOR: f32 = 1.25;
 
 pub fn run(payload: &Payload) -> PackingResult {
