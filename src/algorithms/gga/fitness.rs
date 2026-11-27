@@ -26,7 +26,7 @@ impl Fitness {
 
                     acc + occupation_score - height_score
                 })
-                .div((phenotype.parcels.len() | 1) as f32)
+                .div(phenotype.parcels.len().max(1) as f32)
                 .sub(phenotype.unallocated.len() as f32),
         )
     }
